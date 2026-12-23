@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="80" viewBox="0 0 300 80" role="img" aria-label="Email">
+<title>Email</title>
+<style>@font-face{font-family:JBM;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAPIABAAAAAAB3AAAANuAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxaBmA/U1RBVEwATBEICoNIgn8LFAABNgIkAyQEIAWEJgcgDAcb/QXILgacMou+EjbmKEnZuhGfP40P50TOm4uH79d6O/d1f+qZADCpWAKHOpGpKEbJZFetUPTza+79O8TkNtR0ZhYqYiEuYSWYZm00eHg58/2Wmoo3fsYrVIHRMpDqDtFNFy/oTpzg4v2p2Rba/2X5hf2PUzWPEoJ8DHgwhrn4GtVlpbGmFajkpambWiro1oL1ClrBOnd3zpaQ1MpB7XCIJWmPCxEoA5IkZEKFSiFQaKmlmDg8uQgRcvgfQKAw0HjY5P3EjiIXQhxi4fwEoeB/EIpZsVNE40MEApEDqk+plISQydNS7Fwo6VSaAcxoy2M11MdYgEQNloa/N30CcNEQQfm/3ZD9E5UExIU/96TO2He0VSGEagkNJXSU9rPYcgRsO1D4KF5oKJcJKeoCBBJEZXoA0lKA9DdIyNBQJtBQbigK1ZJkEgoOQQLC8LNyzVMmCMuE+J94mEN9VOFg53mgKRouIlmocmJ+uVV0UadrTKmiljKoWnS8Q5Yv0dE++3WU92VG1Bc5i+8TFEUUPcwfl0/3CBWnHoD5EY1KWRG1UkmtU5/vAmryAw+ja6UKDHW1fNiJtHXTLlsU2cHLUcdLT7vDe4mWx9Gnh2BeV5+CdTxqys/43CGA32qJsjY5x1uheWpKO6vKFqa1EVOajR2GnL6s0OymDO9aGyGtahrf1GPAVfxcWDIJk/vrgZsk/8ZlKZjH2Ypes023r0iquuaR8872QWPDHE+N3i1llbUjXXPJT/2aFQ0dE33Hwr1sY3rjQMu95Xs5hvQmAteoYukcbEcKdo4vwzpDjkrV9WVlQ5gJUm+8fjkmkAaHTEDWaTvxnX8RePYX/Phewdzf+//ObJNW4J9+thiCjwukpRNuS5wACMdq0lJYT1hFq3gS2Z/UiO8CNU6LcEOY/rBMQskpuMhr8MCHUGjpBSXVHlBmsGOU62wtVWhuMl+po/aCoKwxVar2gOooK36julBgPhEBCqExchR8HDQrGDhY2OTGMcj1k6LgEJKZIiIkUmU8ET66ZQxSMhwiQoT+euuvn35Knwgsoa9O3QjT9eu4qNLw5zsHiIhpSK0kCP31rcG2Fg5gjPBgcC5pSHAx0LSN4yjIsYnshghdT34hcmIy7froYwsOOTYFqmobiAjU0Lg1FqNlMqzs/9Qj5N+J3D3kAgA=) format("woff2")}
+text{font-family:JBM,JBMv,ui-monospace,monospace;white-space:pre}
+.pop,.fade,.drop,.flip,.grow,.draw,.noise,.sweep,.type{animation-duration:10s;animation-iteration-count:infinite;animation-fill-mode:backwards}
+.pop,.flip,.drop{transform-box:fill-box;transform-origin:center}
+.pop{animation-name:pop}.fade{animation-name:fade}.drop{animation-name:drop}.flip{animation-name:flip}
+.grow{animation-name:grow;transform-box:fill-box;transform-origin:left}
+.draw{animation-name:draw;stroke-dasharray:1 1}
+.noise{animation-name:noise;opacity:.22}
+.sweep{animation-name:sweep;opacity:0}
+.type{animation-name:type;transform-box:fill-box;transform-origin:right;transform:scaleX(0)}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}3%{opacity:1;transform:scale(1.15)}5%,90%{opacity:1;transform:none}94%,100%{opacity:0;transform:scale(.2)}}
+@keyframes fade{0%{opacity:0}4%,90%{opacity:1}94%,100%{opacity:0}}
+@keyframes drop{0%{opacity:0;transform:translateY(-60px)}5%{opacity:1;transform:translateY(4px)}7%,90%{opacity:1;transform:none}94%,100%{opacity:0}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}6%,90%{opacity:1;transform:none}94%,100%{opacity:0;transform:scaleX(0)}}
+@keyframes grow{0%{transform:scaleX(0)}14%,90%{opacity:1;transform:none}94%,100%{opacity:0}}
+@keyframes draw{0%{stroke-dashoffset:1}22%,90%{stroke-dashoffset:0;opacity:1}94%,100%{opacity:0}}
+@keyframes noise{0%{opacity:0}4%,16%{opacity:1}26%,90%{opacity:.22}94%,100%{opacity:0}}
+@keyframes sweep{0%,30%{opacity:0;transform:translateX(0)}32%{opacity:1}46%{opacity:1;transform:translateX(var(--to))}48%,100%{opacity:0;transform:translateX(var(--to))}}
+@keyframes type{0%{transform:scaleX(1)}14%,90%{transform:scaleX(0)}95%,100%{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="298" height="78" rx="18" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+<rect x="264" y="17" width="12" height="12" rx="2.64" fill="#F08A80" class="pop" style="animation-delay:0s"/><rect x="264" y="34" width="12" height="12" rx="2.64" fill="#E1141A" class="pop" style="animation-delay:0.2s"/><rect x="264" y="51" width="12" height="12" rx="2.64" fill="#9A0B10" class="pop" style="animation-delay:0.4s"/><g class="fade" style="animation-delay:0.2s"><g transform="translate(36 24) scale(1.33)" fill="none" stroke="#1E0B0C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></g><text x="86" y="49" font-size="24" font-weight="700" fill="#1E0B0C" text-anchor="start">Email</text></g>
+</svg>

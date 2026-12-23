@@ -1,0 +1,155 @@
+{
+  "username": "duyanhDev",
+  "name": "DUY ANH",
+  "role": "[Your role, e.g. Full stack developer]",
+  "location": "[City, Country]",
+  "photo": {
+    "file": "1791448199519_2088093758434801083_7952819771910857503_00e9b6b3c2cc7507b5fefb8adf68ce06.jpg",
+    "crop": {
+      "left": 750,
+      "top": 1046,
+      "size": 270
+    },
+    "outline": [
+      [788, 1143],
+      [792, 1103],
+      [819, 1073],
+      [860, 1057],
+      [902, 1054],
+      [942, 1069],
+      [968, 1100],
+      [977, 1137],
+      [972, 1168],
+      [978, 1180],
+      [972, 1209],
+      [959, 1225],
+      [951, 1261],
+      [951, 1295],
+      [996, 1311],
+      [1041, 1348],
+      [735, 1350],
+      [783, 1327],
+      [826, 1309],
+      [826, 1276],
+      [808, 1236],
+      [800, 1198],
+      [795, 1174]
+    ]
+  },
+  "about": [
+    {
+      "message": "[What you are building now]",
+      "date": "today"
+    },
+    {
+      "message": "[What you are learning]",
+      "date": "this week"
+    },
+    {
+      "message": "[Something you shipped]",
+      "date": "last month"
+    },
+    {
+      "message": "[When you started]",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Node.js",
+    "HTML5",
+    "CSS",
+    "Git",
+    "GitHub"
+  ],
+  "projects": [
+    {
+      "name": "your-repo-1",
+      "link": "https://github.com/duyanhDev?tab=repositories",
+      "description": "[One sentence about project 1]",
+      "language": "JavaScript",
+      "tags": [
+        "tag-one",
+        "tag-two"
+      ]
+    },
+    {
+      "name": "your-repo-2",
+      "link": "https://github.com/duyanhDev?tab=repositories",
+      "description": "[One sentence about project 2]",
+      "language": "JavaScript",
+      "tags": [
+        "tag-one",
+        "tag-two"
+      ]
+    },
+    {
+      "name": "your-repo-3",
+      "link": "https://github.com/duyanhDev?tab=repositories",
+      "description": "[One sentence about project 3]",
+      "language": "JavaScript",
+      "tags": [
+        "tag-one",
+        "tag-two"
+      ]
+    },
+    {
+      "name": "your-repo-4",
+      "link": "https://github.com/duyanhDev?tab=repositories",
+      "description": "[One sentence about project 4]",
+      "language": "JavaScript",
+      "tags": [
+        "tag-one",
+        "tag-two"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://instagram.com/your-handle"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/duyanhDev"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/your-handle"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:you@example.com"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "ramp": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "ramp": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
+    }
+  }
+}
